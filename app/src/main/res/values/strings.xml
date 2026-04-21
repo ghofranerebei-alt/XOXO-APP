@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">XOXO</string>
+    <string-array name="nb_parties_array">
+        <item>5 parties</item>
+        <item>10 parties</item>
+        <item>15 parties</item>
+    </string-array>
+</resources>
